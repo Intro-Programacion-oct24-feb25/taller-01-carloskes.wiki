@@ -15,3 +15,10 @@ En la categoría "Java with Ant" elegimos el proyecto "Java Application" y le da
 ### 3. Tres
 Elegimos un nombre para nuestro proyecto y le damos a "Finish" / "Finalizar"
 ![image](https://github.com/user-attachments/assets/020935dc-c8a9-4f46-ab64-672bcaa280bf)
+
+### 4. Cuatro
+Vamos a la última línea del código _(debajo de // TODO code application logic here)_ y pegamos el siguiente código:
+**System.out.println("Hola mundo");**
+
+![image](https://github.com/user-attachments/assets/4054b0fb-38b3-489a-9b14-3a756804271d)
+
